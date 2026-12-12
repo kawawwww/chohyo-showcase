@@ -1,3 +1,4 @@
+[English](README.en.md) | 日本語
 # 帳票読み取りツール(chohyo)
 
 請求書のPDF・画像から、取引先・日付・金額・明細を読み取り、Excel/CSVにするツールです。
